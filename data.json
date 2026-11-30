@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Утренний бег",
+    "category": "кардио",
+    "amount": 20,
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Велосипед",
+    "category": "кардио",
+    "amount": 30,
+    "completed": true
+  },
+  {
+    "id": 3,
+    "title": "Приседания",
+    "category": "силовая",
+    "amount": 15,
+    "completed": true
+  },
+  {
+    "id": 4,
+    "title": "Растяжка",
+    "category": "гибкость",
+    "amount": 10,
+    "completed": false
+  }
+]
